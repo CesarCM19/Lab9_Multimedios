@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Letreros UCR</title>
+
+  <!-- Carga los Web Components -->
+  <script type="module" src="main.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 2rem;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+    }
+
+    .wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      align-items: flex-start;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+
+    <!-- ══ LETRERO 1: La Sede Te Acompaña ══ -->
+    <letrero-sede
+      subtitulo="El respeto no se negocia"
+      llamada="¡Pará ya de acosar!"
+      qr-texto="Si necesitas ayuda, escanea este QR"
+      qr-src="img/qr.png"
+      persona-src="img/Alto-removebg-preview.png"
+    ></letrero-sede>
+
+    <!-- ══ LETRERO 2: Direccional Azul ══ -->
+    <letrero-direccional
+      footer="UCR"
+      items='[
+        { "label": "Aulas 5, 6, 7" },
+        { "label": "Apoyo Informático" },
+        { "label": "Servidores" },
+        { "label": "Laboratorio 1 y 2" },
+        { "label": "Coordinación<br>Informática Empresarial" }
+      ]'
+    ></letrero-direccional>
+
+  </div>
+</body>
+</html>
